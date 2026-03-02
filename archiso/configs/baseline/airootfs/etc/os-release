@@ -1,0 +1,7 @@
+NAME="Velora OS"
+PRETTY_NAME="Velora OS"
+ID=velora
+ID_LIKE=arch
+BUILD_ID=rolling
+ANSI_COLOR="1;31"
+HOME_URL="https://github.com/Zagot-byte/VeloraOS"
